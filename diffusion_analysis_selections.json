@@ -1,0 +1,60 @@
+{
+  "C:\\Users\\Eders\\Downloads\\WhatsApp Video 2026-11-23 at 15.09.55.mp4": {
+    "timecourse": {
+      "frame_size": [
+        848,
+        480
+      ],
+      "video_signature": {
+        "size": 42974826,
+        "mtime_ns": 1795443002507327300
+      },
+      "measurement_roi": [
+        346,
+        236,
+        43,
+        46
+      ],
+      "reference_roi": [
+        368,
+        68,
+        50,
+        28
+      ]
+    },
+    "profile": {
+      "frame_size": [
+        848,
+        480
+      ],
+      "video_signature": {
+        "size": 42974826,
+        "mtime_ns": 1795443002507327300
+      },
+      "calibration_points": [
+        [
+          139,
+          239
+        ],
+        [
+          558,
+          244
+        ]
+      ],
+      "dish_diameter_cm": 9.0,
+      "scale_cm_per_pixel": 0.021478184404577882,
+      "strip_roi": [
+        136,
+        241,
+        424,
+        3
+      ],
+      "reference_roi": [
+        484,
+        203,
+        20,
+        80
+      ]
+    }
+  }
+}
